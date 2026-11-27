@@ -1,0 +1,13 @@
+# Compiled executables
+/StudentManagement
+/first
+/if-1
+/user-input
+/var
+*.o
+*.obj
+*.exe
+*.out
+
+# macOS metadata
+.DS_Store
